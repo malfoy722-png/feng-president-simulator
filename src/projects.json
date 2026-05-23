@@ -1,0 +1,381 @@
+[
+  {
+    "id": 1,
+    "name": "东城智造设备有限公司",
+    "industry": "制造业",
+    "amount": 1800,
+    "purpose": "采购数控机床并补充流动资金",
+    "financials": {
+      "revenueTrend": "近三年收入稳步增长，最近一期增速放缓",
+      "debtRatio": "58%",
+      "cashflow": "经营现金流为正，但回款周期拉长",
+      "collateral": "厂房抵押，评估折扣后覆盖约 80%"
+    },
+    "riskHints": ["下游客户集中度偏高", "设备订单验收周期较长"],
+    "clues": [
+      "企业经营基本面扎实，近三年纳税记录完整",
+      "行业景气度处于上行区间，同业对该客户评价正面",
+      "抵质押物权属清晰、登记完整，处置路径明确"
+    ],
+    "hiddenFactors": {
+      "fakeFinance": false,
+      "guaranteeValid": true,
+      "industryCycle": "up",
+      "fraudRisk": "low"
+    },
+    "committeeOpinions": [
+      { "type": "风控派", "attitude": "附条件同意", "text": "基本面还行，但我建议把厂房抵押登记做扎实，别又出现材料在路上的经典桥段。" },
+      { "type": "业务派", "attitude": "支持", "text": "客户有真实订单，支行盯了半年了，再不批客户就要被隔壁挖走。" },
+      { "type": "老油条", "attitude": "附条件同意", "text": "这个项目吧，有一定可操作空间，重点看贷后别睡着。" },
+      { "type": "技术派", "attitude": "支持", "text": "现金流和订单匹配度较高，行业景气度还在上行，模型建议通过。" },
+      { "type": "拍马屁型", "attitude": "支持", "text": "冯行长一看就能判断，这种实体项目还是符合本行调性的。" }
+    ],
+    "outcomes": {
+      "approve": { "label": "正常收回", "badLoans": 0, "riskScore": -4, "performanceScore": 13, "reputation": 4, "message": "设备投产后订单兑现，客户按期还款。业务条线开始讲述自己的远见。" },
+      "reject": { "label": "错失优质客户", "badLoans": 0, "riskScore": -8, "performanceScore": -9, "reputation": -3, "message": "客户转投同业，后来经营稳定。支行汇报时声音明显小了三分。" },
+      "conditional": { "label": "稳妥收回", "badLoans": 0, "riskScore": -7, "performanceScore": 8, "reputation": 5, "message": "追加抵押后项目平稳落地，收益少一点，但睡眠质量高一点。" }
+    },
+    "feedbackDelay": 1
+  },
+  {
+    "id": 2,
+    "name": "金澜置业集团",
+    "industry": "房地产",
+    "amount": 5000,
+    "purpose": "存量项目开发贷展期及工程款支付",
+    "financials": {
+      "revenueTrend": "销售额连续两年下降",
+      "debtRatio": "82%",
+      "cashflow": "经营现金流持续为负",
+      "collateral": "在建工程抵押，二押痕迹较多"
+    },
+    "riskHints": ["负债率高", "项目去化慢", "担保关系复杂"],
+    "clues": [
+      "部分关联交易细节不够透明，建议核实原始凭证",
+      "抵质押物存在多轮查封记录，处置路径存在不确定性",
+      "行业处于下行周期，同业对该领域授信趋于谨慎",
+      "实际控制人对外担保较多，关联网络较为复杂"
+    ],
+    "hiddenFactors": {
+      "fakeFinance": true,
+      "guaranteeValid": false,
+      "industryCycle": "down",
+      "fraudRisk": "high"
+    },
+    "committeeOpinions": [
+      { "type": "风控派", "attitude": "反对", "text": "我建议否决。报告写得像一份愿望清单，现金流部分尤其有文学性。" },
+      { "type": "业务派", "attitude": "支持", "text": "金额大、收益高，而且地方协调意愿很强，我们不能只看风险不看担当。" },
+      { "type": "老油条", "attitude": "附条件同意", "text": "房地产嘛，不能一棒子打死，也不能一把火照亮。" },
+      { "type": "技术派", "attitude": "反对", "text": "穿透后发现回款预测依赖新一轮涨价，模型把这个假设标红了三次。" },
+      { "type": "拍马屁型", "attitude": "支持", "text": "关键还是看冯行长的战略眼光，别人恐惧时我们也可以谨慎贪婪一下。" }
+    ],
+    "outcomes": {
+      "approve": { "label": "形成不良", "badLoans": 4, "riskScore": 22, "performanceScore": 10, "reputation": -10, "message": "项目销售继续下滑，抵押物处置周期漫长。会议纪要突然变得非常重要。" },
+      "reject": { "label": "成功避雷", "badLoans": 0, "riskScore": -12, "performanceScore": -6, "reputation": 6, "message": "三个月后同业踩雷。风控部没有庆祝，但打印机多打了几份材料。" },
+      "conditional": { "label": "勉强收回", "badLoans": 1, "riskScore": 7, "performanceScore": 4, "reputation": 1, "message": "降额后勉强压住风险，但贷后人员的黑眼圈肉眼可见。" }
+    },
+    "feedbackDelay": 3
+  },
+  {
+    "id": 3,
+    "name": "云袋生活科技",
+    "industry": "平台经济",
+    "amount": 2600,
+    "purpose": "营销补贴和商户结算周转",
+    "financials": {
+      "revenueTrend": "用户数增长快，收入确认口径频繁调整",
+      "debtRatio": "64%",
+      "cashflow": "经营现金流波动大",
+      "collateral": "知识产权质押，估值弹性很有想象力"
+    },
+    "riskHints": ["盈利模式不清晰", "补贴依赖较强", "估值波动大"],
+    "clues": [
+      "知识产权质押估值依赖第三方评估，处置市场流动性有限",
+      "部分上下游客户为新设主体，合作历史较短"
+    ],
+    "hiddenFactors": {
+      "fakeFinance": false,
+      "guaranteeValid": false,
+      "industryCycle": "flat",
+      "fraudRisk": "medium"
+    },
+    "committeeOpinions": [
+      { "type": "风控派", "attitude": "反对", "text": "我看不懂不是它先进，是它真的没赚到钱。" },
+      { "type": "业务派", "attitude": "支持", "text": "这是新经济客户，不能用老眼光看新物种。" },
+      { "type": "老油条", "attitude": "附条件同意", "text": "可以小额试水，别一上来就把泳池买下来。" },
+      { "type": "技术派", "attitude": "附条件同意", "text": "留存率尚可，但补贴停止后的复购数据不足，建议降额。" },
+      { "type": "拍马屁型", "attitude": "支持", "text": "冯行长一直重视数字化转型，这个客户很有汇报价值。" }
+    ],
+    "outcomes": {
+      "approve": { "label": "勉强收回", "badLoans": 1, "riskScore": 9, "performanceScore": 9, "reputation": -2, "message": "客户融到下一轮后还款，但过程像等电梯，按钮按烂了也不来。" },
+      "reject": { "label": "风险规避", "badLoans": 0, "riskScore": -7, "performanceScore": -5, "reputation": -1, "message": "客户暂未出险，但业务部门认为你错过了一个 PPT 很漂亮的未来。" },
+      "conditional": { "label": "小额试水成功", "badLoans": 0, "riskScore": -3, "performanceScore": 6, "reputation": 4, "message": "降额后风险可控，还顺手拿了个数字金融案例。" }
+    },
+    "feedbackDelay": 2
+  },
+  {
+    "id": 4,
+    "name": "恒丰粮油贸易行",
+    "industry": "贸易",
+    "amount": 1200,
+    "purpose": "采购大豆及短期库存周转",
+    "financials": {
+      "revenueTrend": "收入稳定但毛利率偏薄",
+      "debtRatio": "49%",
+      "cashflow": "现金流季节性波动",
+      "collateral": "存货质押，仓单由第三方监管"
+    },
+    "riskHints": ["毛利率低", "存货价格波动", "仓储监管依赖外部机构"],
+    "clues": [
+      "企业经营年限较长，合作银行口碑良好",
+      "存货质押由南储等龙头仓储监管，仓单真实度较高"
+    ],
+    "hiddenFactors": {
+      "fakeFinance": false,
+      "guaranteeValid": true,
+      "industryCycle": "flat",
+      "fraudRisk": "low"
+    },
+    "committeeOpinions": [
+      { "type": "风控派", "attitude": "附条件同意", "text": "仓单要核实，贸易客户最怕纸面上全是货，现场只有风。" },
+      { "type": "业务派", "attitude": "支持", "text": "短平快项目，收益不惊艳，但能补规模。" },
+      { "type": "老油条", "attitude": "支持", "text": "这个客户合作多年，没出过大问题。小问题不算问题，大问题才算问题。" },
+      { "type": "技术派", "attitude": "附条件同意", "text": "价格波动敏感，建议设置质押率警戒线。" },
+      { "type": "拍马屁型", "attitude": "支持", "text": "冯行长抓基础客户的思路一直很稳，这单很贴合。" }
+    ],
+    "outcomes": {
+      "approve": { "label": "正常收回", "badLoans": 0, "riskScore": -2, "performanceScore": 8, "reputation": 2, "message": "贸易周期完成，资金回笼正常。大家短暂地相信流程是有用的。" },
+      "reject": { "label": "规模不足", "badLoans": 0, "riskScore": -5, "performanceScore": -5, "reputation": -2, "message": "客户去了别家，支行月末规模表格看起来有点寂寞。" },
+      "conditional": { "label": "稳健收益", "badLoans": 0, "riskScore": -5, "performanceScore": 5, "reputation": 3, "message": "加监管、降质押率后顺利收回，业务经理嘴上说理解，眼神里都是指标。" }
+    },
+    "feedbackDelay": 0
+  },
+  {
+    "id": 5,
+    "name": "蓝晶光伏建设联合体",
+    "industry": "光伏 + 地产 + 贸易",
+    "amount": 4200,
+    "purpose": "光伏园区建设及配套商业开发",
+    "financials": {
+      "revenueTrend": "收入来自关联交易，增长速度十分励志",
+      "debtRatio": "76%",
+      "cashflow": "经营现金流为负，投资现金流缺口大",
+      "collateral": "设备、土地收益权及关联方保证"
+    },
+    "riskHints": ["业务模式过度复杂", "关联交易占比高", "担保链条较长"],
+    "clues": [
+      "关联交易占比异常偏高，收入确认依赖非市场公允定价",
+      "担保方与借款方资金往来密切，存在资金闭环嫌疑",
+      "行业处于下行周期，同业对该联合体模式普遍持观望态度",
+      "实际控制人关联企业涉及多起合同纠纷"
+    ],
+    "hiddenFactors": {
+      "fakeFinance": true,
+      "guaranteeValid": false,
+      "industryCycle": "down",
+      "fraudRisk": "high"
+    },
+    "committeeOpinions": [
+      { "type": "风控派", "attitude": "反对", "text": "光伏、地产、贸易三合一，我建议再加个餐饮就能上市讲故事了。" },
+      { "type": "业务派", "attitude": "支持", "text": "绿色金融口径很好，材料做得也完整，至少汇报上很漂亮。" },
+      { "type": "老油条", "attitude": "反对", "text": "我不反对创新，但这个创新把我多年经验都创新没了。" },
+      { "type": "技术派", "attitude": "反对", "text": "关联交易网络异常密集，担保方现金流与借款人高度同源。" },
+      { "type": "拍马屁型", "attitude": "附条件同意", "text": "如果冯行长认为有战略意义，我建议条件可以稍微严一点。" }
+    ],
+    "outcomes": {
+      "approve": { "label": "严重不良", "badLoans": 5, "riskScore": 28, "performanceScore": 8, "reputation": -13, "message": "关联方资金链断裂，担保同步失灵。项目名称越长，追偿路径越长。" },
+      "reject": { "label": "精准排雷", "badLoans": 0, "riskScore": -15, "performanceScore": -4, "reputation": 8, "message": "后续监管通报点名同类模式。风控派喝水都像在庆功。" },
+      "conditional": { "label": "小雷未爆大", "badLoans": 2, "riskScore": 12, "performanceScore": 3, "reputation": -1, "message": "条件压住了一部分敞口，但担保还是表演了一个原地消失。" }
+    },
+    "feedbackDelay": 4
+  },
+  {
+    "id": 6,
+    "name": "青禾医药配送",
+    "industry": "医药流通",
+    "amount": 2200,
+    "purpose": "医院应收账款周转",
+    "financials": {
+      "revenueTrend": "收入稳定增长",
+      "debtRatio": "61%",
+      "cashflow": "应收账款占用较高，回款周期稳定",
+      "collateral": "医院应收账款质押，核心医院资质较好"
+    },
+    "riskHints": ["应收账款占比较高", "医保回款周期影响资金安排"],
+    "clues": [
+      "下游核心医院为三甲公立，回款信用记录优良",
+      "行业处于政策利好周期，医保结算效率提升",
+      "企业纳税及社保缴纳记录完整，经营规范性好"
+    ],
+    "hiddenFactors": {
+      "fakeFinance": false,
+      "guaranteeValid": true,
+      "industryCycle": "up",
+      "fraudRisk": "low"
+    },
+    "committeeOpinions": [
+      { "type": "风控派", "attitude": "附条件同意", "text": "应收确权要做实，不然应收账款就是账上很热闹，钱上很安静。" },
+      { "type": "业务派", "attitude": "支持", "text": "医药配送现金流有节奏，客户也愿意沉淀结算。" },
+      { "type": "老油条", "attitude": "支持", "text": "这类客户别嫌慢，慢有慢的好，至少不突然给你表演空中转体。" },
+      { "type": "技术派", "attitude": "支持", "text": "核心医院付款数据稳定，坏账概率低。" },
+      { "type": "拍马屁型", "attitude": "支持", "text": "这种民生领域客户，冯行长批起来既稳又有温度。" }
+    ],
+    "outcomes": {
+      "approve": { "label": "正常收回", "badLoans": 0, "riskScore": -5, "performanceScore": 12, "reputation": 5, "message": "医院回款按节奏到账，项目平稳结束。大家甚至没有机会写反思。" },
+      "reject": { "label": "错失稳健业务", "badLoans": 0, "riskScore": -9, "performanceScore": -8, "reputation": -4, "message": "客户转向同业并保持正常。业务派在会上沉默得很有意见。" },
+      "conditional": { "label": "稳健收回", "badLoans": 0, "riskScore": -8, "performanceScore": 8, "reputation": 6, "message": "确权后放款，回款顺利。风控和业务罕见地没有互相翻白眼。" }
+    },
+    "feedbackDelay": 1
+  },
+  {
+    "id": 7,
+    "name": "万桥城投服务有限公司",
+    "industry": "平台企业",
+    "amount": 6000,
+    "purpose": "基础设施维护及存量债务置换",
+    "financials": {
+      "revenueTrend": "收入主要来自政府购买服务",
+      "debtRatio": "88%",
+      "cashflow": "经营现金流依赖财政拨付",
+      "collateral": "公益性资产较多，商业化处置能力弱"
+    },
+    "riskHints": ["财政依赖度高", "债务率偏高", "抵押物处置弱"],
+    "clues": [
+      "抵质押物以公益性资产为主，商业化处置路径受限",
+      "地方财政收入增速放缓，转移支付占比上升",
+      "部分子公司股权存在代持安排，实际控制关系不够清晰"
+    ],
+    "hiddenFactors": {
+      "fakeFinance": false,
+      "guaranteeValid": false,
+      "industryCycle": "down",
+      "fraudRisk": "medium"
+    },
+    "committeeOpinions": [
+      { "type": "风控派", "attitude": "反对", "text": "公益性资产抵押听起来很安心，处置时就会发现它主要提供情绪价值。" },
+      { "type": "业务派", "attitude": "支持", "text": "平台客户关系重要，不能只算一笔账，要算一盘棋。" },
+      { "type": "老油条", "attitude": "附条件同意", "text": "棋是棋，账是账，棋输了可以复盘，账坏了要问责。" },
+      { "type": "技术派", "attitude": "附条件同意", "text": "财政覆盖倍数下降，建议缩短期限并设置资金监管。" },
+      { "type": "拍马屁型", "attitude": "支持", "text": "冯行长统筹大局的能力在这种项目上最能体现。" }
+    ],
+    "outcomes": {
+      "approve": { "label": "延期回收", "badLoans": 2, "riskScore": 15, "performanceScore": 14, "reputation": -4, "message": "财政拨付延迟，贷款多次展期。每个人都说这是阶段性问题。" },
+      "reject": { "label": "关系承压", "badLoans": 0, "riskScore": -10, "performanceScore": -10, "reputation": -6, "message": "风险避开了，但外部协调会上你的名字出现频率略高。" },
+      "conditional": { "label": "有惊无险", "badLoans": 0, "riskScore": 0, "performanceScore": 8, "reputation": 4, "message": "缩期限、控用途后按期回收。业务规模没吃满，但责任边界很清楚。" }
+    },
+    "feedbackDelay": 3
+  },
+  {
+    "id": 8,
+    "name": "锦绣纺织出口",
+    "industry": "外贸制造",
+    "amount": 1600,
+    "purpose": "出口订单备货及汇率套保保证金",
+    "financials": {
+      "revenueTrend": "出口订单恢复，毛利率小幅改善",
+      "debtRatio": "55%",
+      "cashflow": "订单回款周期较长",
+      "collateral": "机器设备抵押及出口信用保险"
+    },
+    "riskHints": ["汇率波动", "海外客户集中", "设备抵押变现一般"],
+    "clues": [
+      "出口信保已获中信保额度批复，覆盖率充足",
+      "企业海关出口数据与报关单匹配一致",
+      "海外客户为知名品牌代工厂，合作年限超五年"
+    ],
+    "hiddenFactors": {
+      "fakeFinance": false,
+      "guaranteeValid": true,
+      "industryCycle": "up",
+      "fraudRisk": "low"
+    },
+    "committeeOpinions": [
+      { "type": "风控派", "attitude": "附条件同意", "text": "出口信保要核验额度，别把保单当护身符。" },
+      { "type": "业务派", "attitude": "支持", "text": "订单真实，客户配合度高，正适合做综合金融服务。" },
+      { "type": "老油条", "attitude": "支持", "text": "纺织不性感，但还钱这件事本来也不靠性感。" },
+      { "type": "技术派", "attitude": "支持", "text": "订单、报关、回款流水匹配度较高。" },
+      { "type": "拍马屁型", "attitude": "支持", "text": "冯行长支持实体外贸，这单说出去也有底气。" }
+    ],
+    "outcomes": {
+      "approve": { "label": "正常收回", "badLoans": 0, "riskScore": -4, "performanceScore": 10, "reputation": 4, "message": "海外客户按期付款，汇率风险也控制住了。业务经理终于笑得不那么用力。" },
+      "reject": { "label": "审慎过度", "badLoans": 0, "riskScore": -8, "performanceScore": -7, "reputation": -3, "message": "客户订单顺利完成，同业吃下业务。你获得了稳健，也失去了一点掌声。" },
+      "conditional": { "label": "稳健收回", "badLoans": 0, "riskScore": -7, "performanceScore": 7, "reputation": 5, "message": "加信保核验后放款，项目顺利回收。材料厚了，心也稳了。" }
+    },
+    "feedbackDelay": 0
+  },
+  {
+    "id": 9,
+    "name": "瑞源新能源物流",
+    "industry": "物流",
+    "amount": 3000,
+    "purpose": "购买新能源重卡并扩充干线运力",
+    "financials": {
+      "revenueTrend": "收入增长快但利润薄",
+      "debtRatio": "69%",
+      "cashflow": "车辆投入期现金流紧张",
+      "collateral": "车辆抵押及核心客户运费回款监管"
+    },
+    "riskHints": ["扩张速度较快", "核心客户单一", "车辆残值不确定"],
+    "clues": [
+      "部分新增线路签约客户为近期注册主体，合作稳定性待观察",
+      "车辆抵押登记需逐台办理，存在操作落地风险"
+    ],
+    "hiddenFactors": {
+      "fakeFinance": false,
+      "guaranteeValid": true,
+      "industryCycle": "flat",
+      "fraudRisk": "medium"
+    },
+    "committeeOpinions": [
+      { "type": "风控派", "attitude": "附条件同意", "text": "可以做，但别让车辆抵押变成一堆不好找的车牌号。" },
+      { "type": "业务派", "attitude": "支持", "text": "绿色物流，客户扩张期，正是银行介入窗口。" },
+      { "type": "老油条", "attitude": "附条件同意", "text": "扩张期客户像刚拿驾照，能上路，但副驾最好有人。" },
+      { "type": "技术派", "attitude": "附条件同意", "text": "核心客户回款可监管，建议分批投放。" },
+      { "type": "拍马屁型", "attitude": "支持", "text": "冯行长一向强调服务绿色产业链，这单角度很正。" }
+    ],
+    "outcomes": {
+      "approve": { "label": "小幅逾期", "badLoans": 1, "riskScore": 8, "performanceScore": 11, "reputation": -1, "message": "扩张过快导致短期逾期，后续靠核心客户回款补上。过程不美，结果尚可。" },
+      "reject": { "label": "机会流失", "badLoans": 0, "riskScore": -6, "performanceScore": -6, "reputation": -2, "message": "客户获得融资后规模扩大，支行开始怀念那台没批出去的重卡。" },
+      "conditional": { "label": "分批成功", "badLoans": 0, "riskScore": -4, "performanceScore": 7, "reputation": 5, "message": "分批放款后扩张节奏放缓，项目平稳收回。司机稳，行长也稳。" }
+    },
+    "feedbackDelay": 2
+  },
+  {
+    "id": 10,
+    "name": "启明星教育科技",
+    "industry": "教育服务",
+    "amount": 1400,
+    "purpose": "校区租金及线上课程研发",
+    "financials": {
+      "revenueTrend": "收入恢复但政策敏感度高",
+      "debtRatio": "63%",
+      "cashflow": "预收款占比较高",
+      "collateral": "创始人保证及少量设备抵押"
+    },
+    "riskHints": ["政策敏感", "预收款合规压力", "轻资产担保弱"],
+    "clues": [
+      "预收培训费监管账户余额与报表存在差异，需核实资金用途",
+      "创始人个人对外担保余额较大，还款意愿虽强但能力受限",
+      "行业处于政策调整期，多地出台预收费监管新规"
+    ],
+    "hiddenFactors": {
+      "fakeFinance": true,
+      "guaranteeValid": false,
+      "industryCycle": "down",
+      "fraudRisk": "medium"
+    },
+    "committeeOpinions": [
+      { "type": "风控派", "attitude": "反对", "text": "轻资产、预收款、政策敏感，三个词放一起就像风险部年会节目单。" },
+      { "type": "业务派", "attitude": "支持", "text": "客户转型线上，现金回笼速度快，有机会做账户结算。" },
+      { "type": "老油条", "attitude": "反对", "text": "我不是保守，我只是见过太多创始人保证最后变成创始人保证会努力。" },
+      { "type": "技术派", "attitude": "反对", "text": "退费率上升，预收款覆盖未来服务成本不足。" },
+      { "type": "拍马屁型", "attitude": "附条件同意", "text": "如果冯行长想支持民生服务，我建议额度控制在象征性支持。" }
+    ],
+    "outcomes": {
+      "approve": { "label": "出险", "badLoans": 3, "riskScore": 18, "performanceScore": 6, "reputation": -8, "message": "政策收紧后校区关停，退费挤兑出现。保证人表示自己也很突然。" },
+      "reject": { "label": "成功避险", "badLoans": 0, "riskScore": -12, "performanceScore": -4, "reputation": 5, "message": "客户后续现金流恶化。否决意见被翻出来看了好几遍。" },
+      "conditional": { "label": "轻微损失", "badLoans": 1, "riskScore": 5, "performanceScore": 2, "reputation": 0, "message": "小额支持后仍出现风险，但损失可控。象征性支持最后真的只剩象征意义。" }
+    },
+    "feedbackDelay": 1
+  }
+]
